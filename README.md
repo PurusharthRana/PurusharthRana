@@ -8,13 +8,15 @@
 
 ### 🛒 Spring Boot E-Commerce Platform
 
-A secure and scalable E-Commerce backend built with:
+A secure and scalable Spring Boot E-Commerce backend designed with clean architecture and deployed on AWS.
+
+### 🛠 Core Technologies
 
 - 🌱 Spring Boot
 - 🔐 Spring Security
 - 🔑 JWT Authentication
 - 🗄 PostgreSQL
-- ☁ AWS Elastic Beanstalk
+- ☁️ AWS Elastic Beanstalk
 - 🛢 Amazon RDS
 
 🔗 **Repository:** [Spring Boot E-Commerce Platform](https://github.com/PurusharthRana/springboot-ecommerce-platform)
