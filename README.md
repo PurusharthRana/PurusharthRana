@@ -1,6 +1,6 @@
 # Hi 👋, I'm Purusharth Rana
 
-### Backend Developer passionate about building secure and scalable web applications using Java and Spring Boot.
+### Backend Developer passionate about building secure and scalable web applications using Java, Spring Boot, and REST APIs.
 
 ---
 
