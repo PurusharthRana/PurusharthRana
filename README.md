@@ -17,8 +17,7 @@ A secure and scalable E-Commerce backend built with:
 - ☁ AWS Elastic Beanstalk
 - 🛢 Amazon RDS
 
-🔗 **Repository:**  
-https://github.com/PurusharthRana/springboot-ecommerce-platform
+🔗 **Repository:** [Spring Boot E-Commerce Platform](https://github.com/PurusharthRana/springboot-ecommerce-platform)
 
 ---
 
