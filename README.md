@@ -28,14 +28,6 @@ https://github.com/PurusharthRana/springboot-ecommerce-platform
 
 ---
 
-## 📊 GitHub Stats
-
-![Purusharth's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PurusharthRana&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PurusharthRana&layout=compact&theme=github_dark)
-
----
-
 ## 📫 Connect
 
 - 💼 LinkedIn: https://www.linkedin.com/in/purusharth-rana-90b52b324
